@@ -6,7 +6,7 @@ This app also happens to download my kids' photos/videos from <a href="https://m
 
 See Releases for Mac downloads.
 
-Requires `pnpm` and `cargo` and <a href="https://v2.tauri.app/reference/cli/>Tauri installed</a>.
+Requires `pnpm` and `cargo` and [Tauri](https://v2.tauri.app/) installed.
 
 To run in dev mode on Linux/Mac, try:
 
