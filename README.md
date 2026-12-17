@@ -20,3 +20,6 @@ To build:
 ```sh
 pnpm tauri build
 ```
+
+(Tested last year once on Windows, didn't work, never got around to fixing it.)
+
